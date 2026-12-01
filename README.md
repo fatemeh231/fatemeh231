@@ -164,20 +164,18 @@ I have completed **8 full-scale projects** across 7 industries, including Health
 
 ---
 
+### 💡 Trading & Research Philosophy
+> *"I don't just build models; I build systems that survive real market conditions. My trading bots achieve sustainable returns by strictly enforcing risk management (Kelly Criterion) and eliminating emotional bias through automated, data-driven execution."*
+
 
 ---
 
 ## 📬 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/seyedeh-fatemeh-hosseininasab-7320bb322)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/fatemeh-hosseininasab)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/fatemeh231)
 
 ---
-
-## 💡 Fun Fact
-
-> *"I'm a Crypto Trader who uses data science to predict market movements. My trading bots have achieved 5-10% monthly returns using Kelly Criterion and machine learning models."*
-
 ---
 
 ## 📄 License
