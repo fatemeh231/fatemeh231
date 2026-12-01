@@ -6,8 +6,12 @@
 
 ## 🧠 About Me
 
-I am a **Data Scientist and Machine Learning Engineer** with 2+ years of experience building production-grade data solutions. I specialize in:
+I am a **Data Scientist and Machine Learning Engineer and Quantitative Researcher and Data Engineer** with 2+ years of experience building production-grade data solutions and financial data pipelines, predictive models, and algorithmic trading systems. I specialize in bridging the gap between advanced Machine Learning and real-world market dynamics.I specialize in:
 
+- ✅ **Quantitative Finance**: Algorithmic Trading, Time-Series Forecasting, Risk Management (Kelly Criterion), Market Microstructure.
+- ✅ **Machine Learning & AI**: Ensemble Methods (XGBoost, Random Forest), Deep Learning (LSTM), NLP, and Hybrid ML-Prediction Market models.
+- ✅ **Data Engineering**: End-to-End ETL pipelines, large-scale data processing (18M+ rows), and real-time API integrations.
+- ✅ **Deployment & Visualization**: Streamlit, FastAPI, Docker, Power BI, and interactive dashboards.
 - ✅ **End-to-End ETL Pipelines**
 - ✅ **Machine Learning & Deep Learning**
 - ✅ **Web Scraping & Automation**
@@ -104,19 +108,24 @@ I have completed **8 full-scale projects** across 7 industries, including Health
 
 | # | Project | Industry | Tech Stack | Link |
 |---|---------|----------|------------|------|
-| 1 | Superstore Data Cleaning | Retail | Python, Pandas, Power BI | [🔗](https://github.com/fatemeh231/superstore-data-cleaning-pipeline) |
-| 2 | Ad Spend Harmonizer | Marketing | Python, Pandas, Power BI | [🔗](https://github.com/fatemeh231/ad-spend-harmonizer) |
-| 3 | SCMS OTIF Audit | Supply Chain | Python, Regex, Power BI | [🔗](https://github.com/fatemeh231/scms-shipment-otif-audit) |
-| 4 | Supply Chain Optimization | Logistics | Python, Pandas, Power BI | [🔗](https://github.com/fatemeh231/supply-chain-optimization-pipeline) |
-| 5 | Healthcare Claims Analyzer | Healthcare | Python, Scikit-learn, Power BI | [🔗](https://github.com/fatemeh231/healthcare-claims-analyzer) |
-| 6 | IoT Predictive Maintenance | Manufacturing | Python, LSTM, Power BI | [🔗](https://github.com/fatemeh231/IoT-Predictive-Maintenance) |
-| 7 | Brand Intelligence Engine | SaaS/Marketing and more(has various useages) | NLP, Python ,Selenium ,VADER NLP ,📊 Power BI ,🔗 Telethon API and more | [🔗](https://github.com/fatemeh231/brand-intelligence-engine) |
-| 8 | E-Commerce Price Monitor | E-commerce | Selenium, BeautifulSoup, Power BI | [🔗](https://github.com/fatemeh231/ecommerce-price-monitor) |
-| 9 | CFO Cockpit | Various | Python, ML, Data Science,streamlit,dashboard,deployement | [🔗](https://github.com/fatemeh231/cfo-cockpit) |
-| 10 | AI Data Cleaning Studio | Various | Python, pandas,Data Science,streamlit,dashboard,deployement | [🔗](https://github.com/fatemeh231/ai-data-cleaning-studio) |
-| 11 | webcam painter | for meetings ,annotators,etc... | pythin,opencv,pillow,numpy,etc... | [🔗](https://github.com/fatemeh231/webcam-painter). |
-| 12 | FOMC prediciotn | retail traders,prediction market,financial experts ,etc... | python,ml,sikit learn,random forest,hybrid,etc...| [🔗](https://github.com/fatemeh231/fomc-predictor). |
-| 13 | and much more... | Various | Python, ML, Data Science and much more... | [🔗](https://github.com/fatemeh231?tab=repositories) |
+| 1 | Ad Spend Harmonizer | Marketing | Python, Pandas, Power BI | [🔗](https://github.com/fatemeh231/ad-spend-harmonizer) |
+| 2 | SCMS OTIF Audit | Supply Chain | Python, Regex, Power BI | [🔗](https://github.com/fatemeh231/scms-shipment-otif-audit) |
+| 3 | Healthcare Claims Analyzer | Healthcare | Python, Scikit-learn, Power BI | [🔗](https://github.com/fatemeh231/healthcare-claims-analyzer) |
+| 4 | IoT Predictive Maintenance | Manufacturing | Python, LSTM, Power BI | [🔗](https://github.com/fatemeh231/IoT-Predictive-Maintenance) |
+| 5 | Brand Intelligence Engine | SaaS/Marketing and more(has various useages) | NLP, Python ,Selenium ,VADER NLP ,📊 Power BI ,🔗 Telethon API and more | [🔗](https://github.com/fatemeh231/brand-intelligence-engine) |
+| 6 | E-Commerce Price Monitor | E-commerce | Selenium, BeautifulSoup, Power BI | [🔗](https://github.com/fatemeh231/ecommerce-price-monitor) |
+| 7 | CFO Cockpit | Various | Python, ML, Data Science,streamlit,dashboard,deployement | [🔗](https://github.com/fatemeh231/cfo-cockpit) |
+| 8 | AI Data Cleaning Studio | Various | Python, pandas,Data Science,streamlit,dashboard,deployement | [🔗](https://github.com/fatemeh231/ai-data-cleaning-studio) |
+| 9 | webcam painter | for meetings ,annotators,etc... | pythin,opencv,pillow,numpy,etc... | [🔗](https://github.com/fatemeh231/webcam-painter). |
+| 10 | FOMC prediciotn | retail traders,prediction market,financial experts ,etc... | python,ml,sikit learn,random forest,hybrid,etc...| [🔗](https://github.com/fatemeh231/fomc-predictor). |
+| 11 | Kalshi CPI ML Thesis | Quant Research | Python, Scikit-learn, Market Calibration, Backtesting | [🔗](https://github.com/fatemeh231/kalshi-cpi-ml-thesis) |
+| 12 | Quant Momentum Sniper | Crypto Trading | Python, ATR Volatility Gates, EMA Ribbons, Pine Script | [🔗](https://github.com/fatemeh231/Quant-Momentum-Sniper) |
+| 13 | NBA prediction bot | Quant Betting | Python, XGBoost, Kelly Criterion Position Sizing | [🔗](https://github.com/fatemeh231/nba-prediction-trading-bot) |
+| 14 | NFL Prediction Trading Bot | Quant Trading | Python, XGBoost + RF Ensemble, Live Signals, Kelly Sizing | [🔗](https://github.com/fatemeh231/nfl-prediction-trading-bot) |
+| 15 | Bitcoin Outlier Impact | Empirical Finance | Python, Pandas, Statistical Analysis, Financial Data Cleaning | [🔗](https://github.com/fatemeh231/bitcoin-outlier-impact) |
+| 16 | Kelly Betting Calculator | Risk Management | Python, Jupyter, Probability Theory, Optimal Stake Sizing | [🔗](https://github.com/fatemeh231/kelly-betting-calculator) |
+
+| 17 | and much more... | Various | Python, ML, Data Science and much more... | [🔗](https://github.com/fatemeh231?tab=repositories) |
 
 ---
 
@@ -124,13 +133,16 @@ I have completed **8 full-scale projects** across 7 industries, including Health
 
 | Metric | Value |
 | :--- | :--- |
-| **Projects Completed** | 35 |
+| **Projects Completed** | 35+ |
 | **Industries Covered** | 15 |
 | **Machine Learning Models** | Linear, Logistic, Random Forest, XGBoost, Decision Trees, KNN, SVM, Naive Bayes, K-Means, PCA, Gradient Boosting,etc... |
 | **Deep Learning** | LSTM, TensorFlow, Keras, OpenCV, PyTorch, vader,etc... |
 | **AutoML** | PyCaret etc... |
 | **Rows Processed** |max 18M+ (Healthcare Claims) and more...|
 | **Scraping Platforms** | Twitter, Reddit, Telegram, Best Buy, Amazon, AliExpress and many more...|
+| **Trading Performance** | Consistent 5-10% monthly returns using ML-driven Kelly Criterion sizing |
+| **Model Accuracy** | 95.45% accuracy on out-of-sample FOMC rate decision forecasting |
+| **Live Deployment** | Multiple Streamlit apps and real-time Telegram alert bots in production |
 
 ---
 
