@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Fatemeh Hosseininasab
 
-### Data Scientist | ML Engineer | ETL Specialist | Crypto Trader
+### Quantitative Researcher & Financial Engineering Candidate | ML, Stochastic Modeling & Algorithmic Trading | SSRN Author | Data Scientist | ETL Specialist | Crypto Trader
 
 ---
 
