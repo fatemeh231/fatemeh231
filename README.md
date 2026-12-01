@@ -124,7 +124,6 @@ I have completed **8 full-scale projects** across 7 industries, including Health
 | 14 | NFL Prediction Trading Bot | Quant Trading | Python, XGBoost + RF Ensemble, Live Signals, Kelly Sizing | [🔗](https://github.com/fatemeh231/nfl-prediction-trading-bot) |
 | 15 | Bitcoin Outlier Impact | Empirical Finance | Python, Pandas, Statistical Analysis, Financial Data Cleaning | [🔗](https://github.com/fatemeh231/bitcoin-outlier-impact) |
 | 16 | Kelly Betting Calculator | Risk Management | Python, Jupyter, Probability Theory, Optimal Stake Sizing | [🔗](https://github.com/fatemeh231/kelly-betting-calculator) |
-
 | 17 | and much more... | Various | Python, ML, Data Science and much more... | [🔗](https://github.com/fatemeh231?tab=repositories) |
 
 ---
